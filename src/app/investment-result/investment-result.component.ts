@@ -1,0 +1,18 @@
+import { Component} from '@angular/core';
+import { InvestmentService } from '../../services/investment.service';
+@Component({
+  selector: 'app-investment-result',
+  standalone:false,
+  templateUrl: './investment-result.component.html',
+  styleUrl: './investment-result.component.css'
+})
+export class InvestmentResultComponent {
+  constructor(private investmentservice: InvestmentService) {}
+
+  get result(){
+    return this.investmentservice.resultdata;
+  }
+   
+
+
+}
